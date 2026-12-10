@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+tmp/
+out-tsc/
+bazel-out/
+
+# Angular cache
+.angular/
+
+# Test and coverage output
+coverage/
+/libpeerconnection.log
+testem.log
+/typings
+
+# Environment and secrets
+.env*
+
+# Logs
+npm-debug.log*
+yarn-error.log*
+
+# Editors
+.idea/
+*.sublime-workspace
+.history/
+
+# OS files
+.DS_Store
+Thumbs.db
